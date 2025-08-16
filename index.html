@@ -1,0 +1,71 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>             
+<body >
+    
+        <form id="userForm" class="form-container">
+            <h2>Create your Account</h2>
+            
+            <div class="form-row">
+                <label>Name</label>
+                <input type="text" placeholder="Enter Name" id="name" required>
+            </div>
+            <span class="error" id="nameError"></span>
+            
+            <div class="form-row">
+                <label>Email</label>
+                <input type="email" placeholder="Enter Email" id="email" required>
+            </div>
+            <span class="error" id="emailError"></span>
+            
+            <div class="form-row">
+                <label>Password</label>
+                <input type="password" placeholder="password" id="password" required>
+            </div>
+            
+            <div class="form-row">
+                <label>Number</label>
+                <input  placeholder="Mobile Number" id="number" required>
+            </div>
+            
+            <button class="btn_button" type="submit">Submit</button>
+        </form>
+        
+        <!-- Popup Modal -->
+        <div id="popupModal" class="popup-modal">
+            <div class="popup-content">
+                <span class="close-btn">&times;</span>
+                <h3 id="popupTitle">Message</h3>
+                <p id="popupMessage"></p>
+                <button id="popupOkBtn" class="popup-btn">OK</button>
+            </div>
+        </div>
+        
+        <!-- Overlay -->
+        <div id="overlay" class="overlay"></div>
+    <div class="table-container">
+        <table id="dataTable" class="table">
+            <thead>
+                <tr class="row">
+                    <th clas>Name</th>
+                    <th clas>Email</th>
+                    <th clas>Password</th>
+                    <th clas>Number</th>
+                    <th clas>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+            
+            </tbody>
+        </table>
+    </div>  
+    <script src="./javascript/script.js"></script>
+</body>
+</html>
+
